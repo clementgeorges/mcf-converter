@@ -67,7 +67,7 @@ Column {
     }
   }
 
-  Text { text: "From"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
+  Text { textFormat: Text.PlainText; text: "From"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
   Flow {
     width: parent.width
     spacing: 5
@@ -83,7 +83,7 @@ Column {
     }
   }
 
-  Text { text: "To"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
+  Text { textFormat: Text.PlainText; text: "To"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
   Flow {
     width: parent.width
     spacing: 5
@@ -110,6 +110,7 @@ Column {
   }
 
   Text {
+    textFormat: Text.PlainText
     width: parent.width
     visible: tab.ready
     text: "1 " + tab.from + " = " + C.fmt(tab.rates ? tab.rates[tab.to] / tab.rates[tab.from] : NaN) + " " + tab.to
@@ -119,6 +120,7 @@ Column {
   }
 
   Text {
+    textFormat: Text.PlainText
     width: parent.width
     visible: tab.status !== ""
     text: tab.status
@@ -131,6 +133,7 @@ Column {
   RowLayout {
     width: parent.width
     Text {
+      textFormat: Text.PlainText
       Layout.fillWidth: true
       text: tab.updated !== "" ? "Rates by ExchangeRate-API · updated " + tab.updated : "Rates by ExchangeRate-API"
       color: tab.theme.muted

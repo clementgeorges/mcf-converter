@@ -2,8 +2,9 @@
 
 A converter for the Omarchy 4 (Quattro) bar: px ↔ rem, fluid typography
 `clamp()`, metric/imperial measures, and currency. It is a native shell
-plugin, so it uses your active Omarchy theme colours and font and re-colours
-itself when you switch themes.
+plugin, so it uses your active Omarchy theme colours and font (square,
+accent-coloured, like the rest of the shell) and re-colours itself when you
+switch themes.
 
 ## Install
 
@@ -25,10 +26,12 @@ chevron to set its position.
 
 - **Click the icon** to start the converter and open it. Nothing beyond the
   icon is loaded until this first click.
-- **Close** (or Esc, or click outside) hides the panel but keeps it running,
+- **Esc**, or a click anywhere outside, hides the panel but keeps it running,
   with your values intact, until you log out or shut down.
-- **Quit** (the button in the panel, or right-click the icon) unloads it.
-  The dimmed icon means it isn't running.
+- **Quit** (the 󰐥 icon at the top of the panel, or right-click the bar icon)
+  unloads it. In the panel, the first click turns the icon into a red
+  **Quit?** and a second click quits; it goes back if you don't confirm. The
+  dimmed icon means it isn't running.
 
 Tabs:
 

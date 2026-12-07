@@ -10,10 +10,11 @@ Rectangle {
   signal clicked()
 
   implicitHeight: valueText.implicitHeight + 10
-  radius: theme.radius
+  radius: 0
   color: mouse.containsMouse ? theme.hover : "transparent"
 
   Text {
+    textFormat: Text.PlainText
     anchors.left: parent.left
     anchors.leftMargin: 8
     anchors.verticalCenter: parent.verticalCenter
@@ -24,6 +25,7 @@ Rectangle {
   }
 
   Text {
+    textFormat: Text.PlainText
     id: valueText
     anchors.right: parent.right
     anchors.rightMargin: 8

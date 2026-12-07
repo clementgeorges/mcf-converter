@@ -13,6 +13,7 @@ Item {
   implicitHeight: caption.implicitHeight + 4 + box.height
 
   Text {
+    textFormat: Text.PlainText
     id: caption
     text: f.label
     color: f.theme.muted
@@ -26,7 +27,7 @@ Item {
     anchors.topMargin: 4
     width: f.width
     height: input.implicitHeight + 12
-    radius: f.theme.radius
+    radius: 0
     color: f.theme.field
     border.width: 1
     border.color: input.activeFocus ? f.theme.fg : f.theme.line
@@ -56,6 +57,7 @@ Item {
     }
 
     Text {
+      textFormat: Text.PlainText
       id: sfx
       anchors.right: parent.right
       anchors.rightMargin: 8

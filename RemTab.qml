@@ -63,6 +63,7 @@ Column {
       onEdited: tab.fromPx()
     }
     Text {
+      textFormat: Text.PlainText
       Layout.alignment: Qt.AlignBottom
       Layout.bottomMargin: 6
       text: "⇄"
@@ -87,6 +88,7 @@ Column {
   }
 
   Text {
+    textFormat: Text.PlainText
     text: "Common sizes at " + C.fmt(tab.base) + "px base — click to copy"
     color: tab.theme.muted
     font.family: tab.theme.font

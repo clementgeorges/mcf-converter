@@ -39,6 +39,7 @@ Column {
   Row {
     spacing: 6
     Text {
+      textFormat: Text.PlainText
       anchors.verticalCenter: parent.verticalCenter
       text: "Enter values in"
       color: tab.theme.muted
@@ -60,6 +61,7 @@ Column {
     NumField { id: maxVp; theme: tab.theme; Layout.fillWidth: true; label: "Max viewport"; suffix: tab.inUnit; text: "1240" }
     NumField { id: rootFs; theme: tab.theme; Layout.fillWidth: true; label: "Root font size"; suffix: "px"; text: "16" }
     Text {
+      textFormat: Text.PlainText
       Layout.fillWidth: true
       Layout.alignment: Qt.AlignBottom
       Layout.bottomMargin: 6
@@ -78,14 +80,14 @@ Column {
     columnSpacing: 10
     rowSpacing: 6
 
-    Text { text: "Output in"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
+    Text { textFormat: Text.PlainText; text: "Output in"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
     Row {
       spacing: 6
       Chip { theme: tab.theme; text: "rem"; selected: tab.remOut; onClicked: tab.remOut = true }
       Chip { theme: tab.theme; text: "px"; selected: !tab.remOut; onClicked: tab.remOut = false }
     }
 
-    Text { text: "Relative to"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
+    Text { textFormat: Text.PlainText; text: "Relative to"; color: tab.theme.muted; font.family: tab.theme.font; font.pixelSize: tab.theme.small }
     Row {
       spacing: 6
       Chip { theme: tab.theme; text: "vw (viewport)"; selected: tab.unit === "vw"; onClicked: tab.unit = "vw" }
@@ -97,12 +99,13 @@ Column {
   Rectangle {
     width: parent.width
     height: out.implicitHeight + 20
-    radius: tab.theme.radius
+    radius: 0
     color: tab.theme.field
     border.width: 1
     border.color: outMouse.containsMouse ? tab.theme.fg : tab.theme.line
 
     Text {
+      textFormat: Text.PlainText
       id: out
       anchors.fill: parent
       anchors.margins: 10
@@ -132,6 +135,7 @@ Column {
   }
 
   Text {
+    textFormat: Text.PlainText
     visible: tab.result.ok
     text: "Rendered size at common " + (tab.unit === "vw" ? "viewport" : "container") + " widths"
     color: tab.theme.muted
